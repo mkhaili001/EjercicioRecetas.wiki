@@ -1,7 +1,8 @@
 # Plantilla
 ## Presentación del Proyecto: "Comparte y Descubre"
-```<head>
-jala
+
+```
+<head>
 ```
 Hoy estamos emocionados de presentarles "Comparte y Descubre", un proyecto diseñado para conectar a amantes de la música, las series y las películas a través de una plataforma colaborativa.
 
