@@ -10,4 +10,4 @@ El objetivo es simple: crear un espacio donde todos puedan compartir sus recomen
 * a
 * b
 * c
-Historial de avances
+# Historial de avances
