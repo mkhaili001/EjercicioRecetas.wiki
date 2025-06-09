@@ -1,4 +1,6 @@
 **Wiki**
+
 * [Home](https://github.com/mkhaili001/EjercicioRecetas/wiki)
+
 **Guia para la instalacion**
-* [installing ](https://github.com/mkhaili001/EjercicioRecetas/wiki)
+* [installing](https://github.com/mkhaili001/EjercicioRecetas.wiki.git)
