@@ -11,3 +11,5 @@ El objetivo es simple: crear un espacio donde todos puedan compartir sus recomen
 * b
 * c
 # Historial de avances
+## tareas realizas
+## tareas pendientes por realizar
