@@ -3,4 +3,4 @@
 * [Home](https://github.com/mkhaili001/EjercicioRecetas/wiki)
 
 **Guia para la instalacion**
-* [installing](https://github.com/mkhaili001/EjercicioRecetas.wiki.git)
+* [installing](https://github.com/mkhaili001/EjercicioRecetas/wiki/pagina-aleatoria)
